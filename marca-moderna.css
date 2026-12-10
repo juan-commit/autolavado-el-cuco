@@ -1,0 +1,116 @@
+:root {
+  color-scheme: light;
+  color: #102c42;
+  background: #fff;
+  --blue: #086b98;
+  --ink: #102c42;
+  --muted: #456477;
+  --line: #c4deea;
+  --lime: #139bc5;
+}
+body, .pulso-header, .site-header, .top { background: #fff; }
+.pulso-header .announcement { background: linear-gradient(95deg,#e0f5fd,#f2fbff); color: #155473; }
+.pulso-header .announcement a, .pulso-header nav, .pulso-header .nav-links a,
+.pulso-header .mobile-menu summary, .pulso-header .mobile-menu-links a { color: var(--ink); }
+.pulso-header .mobile-menu-links { background: #fff; }
+.pulso-header .wordmark, .top .wordmark, .site-header .wordmark, .footer-intro .wordmark {
+  background: transparent;
+  padding: 0;
+}
+.wordmark img { width: clamp(102px,12vw,150px); height: auto; }
+.intro { background: linear-gradient(120deg,#fff 40%,#edf9fe); }
+.intro em { color: #08779e; }
+.hero-media { border-color: #aed3e4; }
+.hero-media .media-bottom { color: white; }
+.process, .booking, .site-footer { background: #ecf8fd; }
+.site-footer, .site-footer a, .site-footer h2 { color: var(--ink); }
+.site-footer .footer-intro p, .site-footer .footer-legal small { color: #34566b; }
+.button, .pulso-header .nav-cta, .site-footer .button { background: #086d96; color: white; }
+.button:hover, .pulso-header .nav-cta:hover, .site-footer .button:hover { background: #075476; color: white; }
+.card, .card:nth-child(2), form, .outline { background: #fff; color: var(--ink); border-color: var(--line); }
+.outline:hover, .contact-icon:hover { background: #e1f5fe; color: #075476; border-color: #3898ba; }
+input, select, textarea { background: #f8fcfe; color: var(--ink); border-color: #a7c6d5; }
+.booking-card, .reminder-box, #preview { background: #f3fbff; color: var(--ink); border-color: var(--line); }
+.demo-list li { border-color: var(--line); }
+#preview form { background: transparent; padding: 0; border: 0; }
+.service-tools { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin: 0 0 .75rem; }
+.service-tools p { margin: 0; font-size: .875rem; color: var(--muted); }
+.service-window {
+  --gap: clamp(.8rem,1.6vw,1.4rem);
+  --tile: clamp(245px,calc((100vw - 9rem) / 3),405px);
+  overflow: auto hidden;
+  width: 100%;
+  padding-block: .4rem 1rem;
+}
+.service-window.is-moving { overflow: hidden; }
+.service-track { display: flex; width: max-content; }
+.service-set { display: flex; gap: var(--gap); padding-inline-end: var(--gap); }
+.service-card { width: var(--tile); flex: none; padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.service-card img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+.service-card > div { padding: clamp(1rem,2.2vw,1.7rem); }
+.service-card h3 { margin: 0 0 .4rem; }
+.service-card p { margin: 0; }
+.service-window.is-moving .service-track { animation: services-right 40s linear infinite; }
+.service-window.is-moving:hover .service-track { animation-play-state: paused; }
+@keyframes services-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+@media (max-width: 740px) {
+  .service-window { --tile: min(78vw,340px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .service-window.is-moving .service-track { animation-play-state: paused; }
+}
+
+
+
+
+
+#servicios {
+  min-height: auto;
+  padding-bottom: clamp(24px, 3vw, 44px);
+}
+#promociones {
+  min-height: auto;
+  padding-block: clamp(32px, 4.5vw, 68px) clamp(32px, 5vw, 74px);
+}
+.promo-window { --tile: clamp(255px, calc((100vw - 9rem) / 3), 400px); }
+.promo-window.is-moving .service-track { animation-duration: 53s; animation-direction: reverse; }
+.promo-card img {
+  aspect-ratio: 5 / 6;
+  object-fit: contain;
+  background: #e1f3fa;
+}
+.promo-card small { display: block; margin-top: .75rem; color: var(--muted); }
+@media (max-width: 740px) {
+  .promo-window { --tile: min(78vw, 340px); }
+}
+
+
+
+/* Marca y fotografías de El Cuco */
+.wordmark img { width: auto; height: 60px; object-fit: contain; }
+.footer-intro .wordmark img { height: 76px; }
+.button[data-contact="whatsapp"] { display: inline-flex; align-items: center; gap: .5rem; white-space: nowrap; }
+.button[data-contact="whatsapp"][hidden] { display: none; }
+.button[data-contact="whatsapp"] img { filter: brightness(0) invert(1); flex: none; }
+.team-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(1.5rem,5vw,4rem); align-items: center; }
+.team-grid img { display: block; width: 100%; height: auto; border-radius: 1rem; }
+.hero-media .shot:first-of-type { object-position: 54% 54%; }
+.hero-media .shot:nth-of-type(2) { object-position: 50% 53%; }
+.hero-media .shot:nth-of-type(3) { object-position: 50% 42%; }
+#servicios, #equipo, #combos, #ubicacion { min-height: min(100svh, 720px); }
+#ubicacion { align-content: center; }
+@media(max-width: 650px) {
+  .team-grid { grid-template-columns: 1fr; }
+  .nav-cta[data-contact="whatsapp"] { padding-inline: .68rem; }
+  .nav-cta[data-contact="whatsapp"] img { width: 16px; height: 16px; }
+  .wordmark img { height: 48px; }
+}
+
+.reservation-page { width: min(100%, 39rem); margin-inline: auto; }
+#login-status { margin-bottom: 0; }
+#login-status:empty { display: none; }
+#login-status:not(:empty) { color: #9f2424; }
+#admin-panel[hidden] { display: none; }

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es-NI">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acceso del negocio · Autolavado El Cuco</title>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="stylesheet" href="pulso.css">
+<link rel="stylesheet" href="moderno.css">
+<link rel="stylesheet" href="reservas.css">
+<link rel="stylesheet" href="marca-moderna.css">
+<body>
+
+<header class="site-header"><nav class="wrap nav" aria-label="Navegación">
+  <a href="./index.html" class="wordmark"><img src="assets/logo.webp" width="420" height="370" alt="Autolavado El Cuco"></a>
+  <a class="outline" href="./index.html">Volver al inicio</a>
+</nav></header>
+
+<main class="wrap section">
+  <section class="booking-card reservation-page" aria-labelledby="access-title">
+    <h1 id="access-title" class="panel-title">Acceso del negocio</h1>
+    <p id="demo-credentials">Credenciales de prueba. Usuario <strong>admin</strong> y contraseña <strong>demo-cuco</strong>.</p>
+    <form id="login" aria-describedby="demo-credentials">
+      <label>Usuario<input name="username" autocomplete="username" required></label>
+      <label>Contraseña<input name="password" type="password" autocomplete="current-password" required></label>
+      <div class="actions">
+        <button class="button" type="submit">Iniciar sesión</button>
+        <button class="outline" type="button" id="fill-login">Autocompletar</button>
+      </div>
+      <p id="login-status" role="alert"></p>
+    </form>
+  </section>
+</main>
+<script defer src="demo.js"></script>
+</body>
+</html>

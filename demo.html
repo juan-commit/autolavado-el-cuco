@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es-NI">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solicitar reserva · Autolavado El Cuco</title>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="stylesheet" href="pulso.css">
+<link rel="stylesheet" href="moderno.css">
+<link rel="stylesheet" href="reservas.css">
+<link rel="stylesheet" href="marca-moderna.css">
+<body>
+
+<header class="site-header"><nav class="wrap nav" aria-label="Navegación">
+  <a href="./index.html" class="wordmark"><img src="assets/logo.webp" width="420" height="370" alt="Autolavado El Cuco"></a>
+  <a class="outline" href="./index.html">Volver al inicio</a>
+</nav></header>
+
+<main class="wrap section">
+  <div class="reservation-page">
+    <h1 class="panel-title">Reservá tu lavado</h1>
+    <p>Demo local. Usá datos ficticios. Tu solicitud queda pendiente de confirmación.</p>
+    <section class="booking-card" id="reserva">
+      
+      <form id="reservation">
+        <label>Tipo de lavado<select name="package" required>
+          <option value="">Elegí un tipo de lavado</option>
+          <option value="exterior">Lavado exterior</option>
+          <option value="moto">Lavado de motos</option>
+        </select></label>
+        <div class="form-grid">
+          <label>Fecha preferida<input type="date" name="date" required></label>
+          <label>Hora preferida<input type="time" name="time" required></label>
+        </div>
+        <label>Nombre ficticio<input name="name" required maxlength="70"></label>
+        <div class="form-grid">
+          <label>Placa ficticia<input name="plate" required maxlength="16" placeholder="DEMO123"></label>
+          <label>Teléfono de prueba (opcional)<input name="phone" type="tel" maxlength="20" placeholder="0000 0001"></label>
+        </div>
+        <label class="consent"><input type="checkbox" name="consent">Acepto recordatorios de retorno para esta prueba</label>
+        <div class="actions"><button class="button">Solicitar reserva</button><button class="outline" type="button" id="fill-example">Cargar ejemplo</button></div>
+      </form>
+      <p id="reservation-status" role="status"></p>
+    </section>
+  </div>
+</main>
+<script defer src="demo.js"></script>
+</body>
+</html>
